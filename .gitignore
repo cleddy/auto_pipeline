@@ -1,0 +1,5 @@
+# 忽略名为 cookies 的文件夹
+fabu/uploaders/cookies/
+jimeng/cookies/
+output/
+logs/
